@@ -1,0 +1,5 @@
+{
+  "name": "Favorite Movies & TV Shows",
+  "description": "An application to manage a list of your favorite movies and TV shows. You can add, view, edit, and delete entries in a table with infinite scrolling.",
+  "requestFramePermissions": []
+}
